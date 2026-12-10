@@ -6,6 +6,10 @@ This project analyses the outbound calling process of an insurance company to un
 
 The idea for this project came from my experience working in insurance sales, where I observed some of the challenges employees faced in meeting their daily sales targets. I wanted to use data to better understand these challenges and identify areas where the existing process could be improved.
 
+## Dashboard Overview
+
+![Overall Performance](dashboards/Overall%20Performance.png)
+
 ## Project Objectives
 
 The objectives of this project were to:
